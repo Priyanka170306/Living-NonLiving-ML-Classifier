@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+opencv-python-headless
+scikit-image
+scikit-learn==1.2.2
+joblib
+Pillow
